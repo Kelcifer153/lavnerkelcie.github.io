@@ -109,6 +109,10 @@ article {
   flex: 4;
 }
 
+article img {
+  max-width: 100%;
+}
+
 aside {
   flex: 1;
 }
